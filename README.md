@@ -22,10 +22,10 @@ Feature engineering
 Parsed UCI moves and replayed games using python-chess to derive features such as move counts, captures, checks, castling, promotions and piece movement. Added game-phase features and encoded relevant metadata. White and Black ratings were modeled separately.
 Model comparison
 The following combined validation MAEs were recorded during the original experiments:
-Model	Validation MAE
-Linear Regression	218.931
-Random Forest	214.282
-XGBoost	208.926
-CatBoost was also trained and used for the final Kaggle submission. The recorded Kaggle score was 226 MAE. Validation and leaderboard scores are measured on different data and need not match.
+Model	Validation MAE<br>
+Linear Regression	218.931<br>
+Random Forest	214.282<br>
+XGBoost	208.926<br>
+CatBoost was also trained and used for the final Kaggle submission.<br> The recorded Kaggle score was 226 MAE. Validation and leaderboard scores are measured on different data and need not match.<br>
 Submission
 The prediction file contains 14,732 rows with id and elo columns, in sample-submission order. Each test game has a White and a Black prediction
